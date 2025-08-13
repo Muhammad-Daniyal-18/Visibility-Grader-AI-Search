@@ -1,0 +1,79 @@
+[
+  {
+    "id": "service-category",
+    "type": "dropdown",
+    "label": "What service do you provide?",
+    "placeholder": "",
+    "helpText": "",
+    "required": true,
+    "options": [
+      "Plumbing Services",
+      "Roofing Services",
+      "HVAC Services",
+      "Electrical Services",
+      "Construction Services",
+      "Landscaping Services",
+      "Cleaning Services",
+      "Auto Repair",
+      "Legal Services",
+      "Medical Services",
+      "Real Estate",
+      "Restaurant/Food Service",
+      "Retail/E-commerce",
+      "Consulting",
+      "Other"
+    ],
+    "order": 1,
+    "isActive": true,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2025-08-05T10:58:48.778Z"
+  },
+  {
+    "id": "city-served",
+    "type": "text",
+    "label": "Which city do you serve?",
+    "placeholder": "e.g., Miami, Phoenix, Seattle",
+    "helpText": "",
+    "required": true,
+    "order": 4,
+    "isActive": true,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2025-08-12T10:29:36.880Z"
+  },
+  {
+    "id": "company-name",
+    "type": "text",
+    "label": "Your company name",
+    "placeholder": "e.g., Craft Roofing Services",
+    "helpText": "",
+    "required": true,
+    "order": 3,
+    "isActive": true,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "company-website",
+    "type": "url",
+    "label": "Your company website",
+    "placeholder": "e.g., craftflow.com",
+    "helpText": "Must match the domain of your email address",
+    "required": true,
+    "order": 4,
+    "isActive": true,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "type": "email",
+    "label": "Enter your email.",
+    "placeholder": "email@email.com",
+    "helpText": "",
+    "required": true,
+    "order": 2,
+    "isActive": true,
+    "id": "1754399726754-8f3lv4a62",
+    "createdAt": "2025-08-05T13:15:26.754Z",
+    "updatedAt": "2025-08-12T10:28:28.637Z"
+  }
+]

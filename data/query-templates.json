@@ -1,0 +1,167 @@
+[
+  {
+    "id": "chatgpt-direct-recommendation",
+    "platform": "chatgpt",
+    "type": "direct_recommendation",
+    "title": "Direct Recommendation",
+    "template": "Can you recommend a {service} service provider in {location}?",
+    "isActive": true,
+    "order": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "chatgpt-best-options",
+    "platform": "chatgpt",
+    "type": "best_options",
+    "title": "Best Options",
+    "template": "What are the best {service} providers in {location}?",
+    "isActive": true,
+    "order": 2,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "chatgpt-location-based",
+    "platform": "chatgpt",
+    "type": "location_based",
+    "title": "Location Based Search",
+    "template": "I need a {service} service near {location}. Any recommendations?",
+    "isActive": true,
+    "order": 3,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "chatgpt-top-rated",
+    "platform": "chatgpt",
+    "type": "top_rated",
+    "title": "Top Rated",
+    "template": "Top rated {service} in {location}",
+    "isActive": true,
+    "order": 4,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "chatgpt-local-search",
+    "platform": "chatgpt",
+    "type": "local_search",
+    "title": "Local Search",
+    "template": "List of best {service} in {location}",
+    "isActive": true,
+    "order": 5,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2025-08-05T14:05:29.186Z"
+  },
+  {
+    "id": "perplexity-direct-recommendation",
+    "platform": "perplexity",
+    "type": "direct_recommendation",
+    "title": "Direct Recommendation",
+    "template": "Can you recommend a {service} service provider in {location}?",
+    "isActive": true,
+    "order": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "perplexity-best-options",
+    "platform": "perplexity",
+    "type": "best_options",
+    "title": "Best Options",
+    "template": "What are the best {service} providers in {location}?",
+    "isActive": true,
+    "order": 2,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "grok-direct-recommendation",
+    "platform": "grok",
+    "type": "direct_recommendation",
+    "title": "Direct Recommendation",
+    "template": "Can you recommend a {service} service provider in {location}?",
+    "isActive": true,
+    "order": 1,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "platform": "perplexity",
+    "type": "location_based",
+    "title": "Location Based Search",
+    "template": "I need a {service} service near {location}. Any recommendations?",
+    "isActive": true,
+    "order": 3,
+    "id": "1754994208741-a6swm4pga",
+    "createdAt": "2025-08-12T10:23:28.741Z",
+    "updatedAt": "2025-08-12T10:23:28.741Z"
+  },
+  {
+    "platform": "perplexity",
+    "type": "top_rated",
+    "title": "Top Rated",
+    "template": "Top rated {service} in {location}",
+    "isActive": true,
+    "order": 4,
+    "id": "1754994270216-wi6x15jcw",
+    "createdAt": "2025-08-12T10:24:30.216Z",
+    "updatedAt": "2025-08-12T10:24:30.216Z"
+  },
+  {
+    "platform": "perplexity",
+    "type": "local_search",
+    "title": "Local Search",
+    "template": "List of best {service} in {location}",
+    "isActive": true,
+    "order": 5,
+    "id": "1754994300284-oz5fanqoi",
+    "createdAt": "2025-08-12T10:25:00.284Z",
+    "updatedAt": "2025-08-12T10:25:00.284Z"
+  },
+  {
+    "platform": "grok",
+    "type": "best_options",
+    "title": "Best Options",
+    "template": "What are the best {service} providers in {location}?",
+    "isActive": true,
+    "order": 2,
+    "id": "1754994333311-xpss834c2",
+    "createdAt": "2025-08-12T10:25:33.311Z",
+    "updatedAt": "2025-08-12T10:25:33.311Z"
+  },
+  {
+    "platform": "grok",
+    "type": "location_based",
+    "title": "Location Based Search",
+    "template": "I need a {service} service near {location}. Any recommendations?",
+    "isActive": true,
+    "order": 3,
+    "id": "1754994361100-1ia3wckzm",
+    "createdAt": "2025-08-12T10:26:01.100Z",
+    "updatedAt": "2025-08-12T10:26:01.100Z"
+  },
+  {
+    "platform": "grok",
+    "type": "top_rated",
+    "title": "Top Rated",
+    "template": "Top rated {service} in {location}",
+    "isActive": true,
+    "order": 4,
+    "id": "1754994396963-zsovth5cz",
+    "createdAt": "2025-08-12T10:26:36.963Z",
+    "updatedAt": "2025-08-12T10:26:36.963Z"
+  },
+  {
+    "platform": "grok",
+    "type": "local_search",
+    "title": "Local Search",
+    "template": "List of best {service} in {location}",
+    "isActive": true,
+    "order": 5,
+    "id": "1754994437034-bn8k9eivn",
+    "createdAt": "2025-08-12T10:27:17.034Z",
+    "updatedAt": "2025-08-12T10:27:17.034Z"
+  }
+]
